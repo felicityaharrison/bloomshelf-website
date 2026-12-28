@@ -46,6 +46,8 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #F7F0
 .more{font-weight:300;font-size:17px;margin:18px 0 0;max-width:520px;text-wrap:balance}
 .small{color:#B4CBC0;font-weight:300;font-size:15px;line-height:1.5;margin:10px 0 0;max-width:520px;text-wrap:balance}
 .small a{white-space:nowrap;color:#F7F0DF;text-underline-offset:3px}
+.small[data-legal]{font-size:13px;margin-top:14px}
+.small[data-legal] a{color:inherit}
 .stage{position:relative;align-self:end;display:flex;justify-content:center;align-items:flex-end;min-height:680px}
 .flowers{position:absolute;left:0;bottom:0;width:100%}
 /* The phone stands on the shelf like a book. */
@@ -85,6 +87,7 @@ input[type=email]{flex:none;width:100%}
 </form>
 <p class="more">Weekly updates, pre-release beta testing and more. No spam, we promise!</p>
 <p class="small">We'll only email you about Bloomshelf. Your address is kept by <a href="https://getanewsletter.com/en/">Get a Newsletter</a>, and you can unsubscribe at any time.</p>
+<p class="small" data-legal><a href="impressum.html">Impressum</a> · <a href="privacy.html">Privacy notice</a></p>
 </div>
 <div class="stage">
 <img class="flowers" src="garden.webp" width="1040" height="790" alt="">
