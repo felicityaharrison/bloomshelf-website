@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Asks search engines to leave the page out. Comes out only when Felicity has decided about the covers: docs/landing-page.md -->
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action https://gansub.com https://getanewsletter.com https://*.getanewsletter.com">
+<meta name="theme-color" content="#0F2E2A">
+<meta name="description" content="Bloomshelf is your literary garden – a beautiful space for your bookshelf to grow. Join the waitlist.">
+<meta property="og:title" content="Bloomshelf: let your bookshelf bloom">
+<meta property="og:description" content="Your literary garden – a beautiful space for your bookshelf to grow.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bloomshelf">
+<meta property="og:image" content="https://bloomshelf.app/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bloomshelf, above a row of painted flowers">
+<meta name="twitter:card" content="summary_large_image">
+<title>Bloomshelf: let your bookshelf bloom</title>
+<link rel="icon" href="icon.png">
+<!-- Playfair Display and Hanken Grotesk, SIL Open Font License: fonts-licence.txt -->
+<style>
+@font-face{font-family:"Playfair Display";src:url(playfair-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Hanken Grotesk";font-weight:300;src:url(hanken-300.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(hanken-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Hanken Grotesk";font-weight:600;src:url(hanken-600.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#0F2E2A;color:#F7F0DF;font:18px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+img{display:block;height:auto}
+main{flex:1;width:100%;max-width:1240px;margin:0 auto;padding:44px 40px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:40px}
+.words{align-self:center;padding:0 0 60px}
+.name{width:190px;margin:0 0 56px}
+h1{font:400 clamp(34px,4vw,52px)/1.15 "Playfair Display",Georgia,"Times New Roman",serif;margin:0}
+h1 img{width:470px;max-width:100%;margin:4px 0 0 -14px}
+.lead{font:400 24px/1.4 "Playfair Display",Georgia,"Times New Roman",serif;margin:24px 0 28px;max-width:520px;text-wrap:balance}
+form{display:flex;gap:12px;max-width:520px;margin:0}
+.hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+input[type=email]{font:inherit;flex:1;min-width:0;min-height:56px;padding:12px 16px;border:1px solid #B4CBC0;border-radius:10px;background:#183F39;color:#F7F0DF}
+input::placeholder{color:#B4CBC0;opacity:1}
+button{font:inherit;font-weight:600;min-height:56px;padding:12px 24px;border:0;border-radius:10px;background:#F6B32F;color:#23180A;cursor:pointer}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #F7F0DF;outline-offset:3px}
+.more{font-weight:300;font-size:17px;margin:18px 0 0;max-width:520px;text-wrap:balance}
+.small{color:#B4CBC0;font-weight:300;font-size:15px;line-height:1.5;margin:10px 0 0;max-width:520px;text-wrap:balance}
+.small a{white-space:nowrap;color:#F7F0DF;text-underline-offset:3px}
+.stage{position:relative;align-self:end;display:flex;justify-content:center;align-items:flex-end;min-height:680px}
+.flowers{position:absolute;left:0;bottom:0;width:100%}
+/* The phone stands on the shelf like a book. */
+.phone{position:relative;width:310px;border:7px solid #07201D;border-bottom:0;outline:1.5px solid #3A6259;border-radius:36px 36px 0 0;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.phone img{width:100%}
+.board{height:12px;background:#2F6357;border-top:3px solid #5C9484}
+.under{height:44px}
+@media(max-width:900px){
+main{display:block;padding:36px 24px 0;text-align:center;max-width:640px}
+.words{padding:0}
+.name{margin:0 auto 30px}
+h1{font-size:clamp(30px,9.2vw,52px)}
+h1 img{margin:4px auto 0}
+.lead{font-size:21px;margin:20px auto 24px}
+form{flex-direction:column;margin:0 auto}
+input[type=email]{flex:none;width:100%}
+.more,.small{margin-left:auto;margin-right:auto}
+.stage{min-height:0;margin:40px -24px 0;padding:0}
+.flowers{left:50%;transform:translateX(-50%);max-width:560px}
+.phone{width:min(56vw,310px);border-width:6px;border-bottom:0;border-radius:30px 30px 0 0}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="words">
+<img class="name" src="wordmark.png" width="1152" height="210" alt="Bloomshelf">
+<h1>Let your bookshelf <img src="bloom.webp" width="1280" height="486" alt="bloom"></h1>
+<p class="lead">Bloomshelf is your literary garden&nbsp;– a&nbsp;beautiful space for your bookshelf to grow.</p>
+<form action="https://gansub.com/s/iGtlSZdLlOz/" method="post">
+<label class="hidden" for="email">Your email address</label>
+<input id="email" name="email" type="email" placeholder="Your email address" autocomplete="email" maxlength="254" required>
+<!-- The two hidden fields of their form. The first has to stay empty: it catches robots. -->
+<input type="hidden" name="gan_repeat_email" value="">
+<input type="hidden" name="visitor_id" value="">
+<button type="submit">Join the waitlist</button>
+</form>
+<p class="more">Weekly updates, pre-release beta testing and more. No spam, we promise!</p>
+<p class="small">We'll only email you about Bloomshelf. Your address is kept by <a href="https://getanewsletter.com/en/">Get a Newsletter</a>, and you can unsubscribe at any time.</p>
+</div>
+<div class="stage">
+<img class="flowers" src="garden.webp" width="1040" height="790" alt="">
+<div class="phone"><img src="app.webp" width="1170" height="2532" alt="The Bloomshelf app: a page called My books, with book covers standing on shelves, favourite authors and a yellow button for scanning."></div>
+</div>
+</main>
+<div class="board"></div>
+<div class="under"></div>
+</body>
+</html>
