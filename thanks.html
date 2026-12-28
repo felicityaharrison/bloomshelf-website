@@ -15,7 +15,7 @@
 @font-face{font-family:"Hanken Grotesk";src:url(hanken-400.woff2) format("woff2");font-display:swap}
 :root{color-scheme:dark}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0F2E2A;color:#F7F0DF;font:18px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center}
+body{position:relative;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0F2E2A;color:#F7F0DF;font:18px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center}
 main{padding:40px 24px 56px;max-width:560px}
 img{display:block;height:auto;margin:0 auto}
 .name{display:inline-block;margin:0 0 36px}
@@ -28,6 +28,8 @@ p{margin:0;text-wrap:balance}
 .soft{color:#B4CBC0;font-size:16px;margin-top:18px}
 p[data-legal]{margin-top:36px;font-size:13px}
 [data-legal] a{color:inherit;text-underline-offset:3px}
+/* On a phone these two links are the last thing on the page. */
+@media(max-width:900px){main{padding-bottom:84px}p[data-legal]{position:absolute;left:0;right:0;bottom:26px;margin:0}}
 </style>
 </head>
 <body>
