@@ -85,12 +85,12 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #F7F0
 .board{height:12px;background:#2F6357;border-top:3px solid #5C9484}
 .under{height:44px}
 .under p{display:none}
-/* Two small triangles at the bottom of a phone's screen: there is more below. They go as soon as somebody scrolls. */
+/* Two small triangles at the bottom right of a phone's screen, under the end of the button: there is more below. They go as soon as somebody scrolls. */
 .hint{display:none}
 @media(max-width:900px){
-.hint{display:flex;justify-content:center;position:fixed;z-index:1;left:0;right:0;bottom:0;height:48px;background:linear-gradient(rgba(15,46,42,0) 20%,#0F2E2A 44%);pointer-events:none;visibility:hidden;opacity:0;transition:opacity .5s,visibility .5s}
+.hint{display:block;position:fixed;z-index:1;right:0;bottom:0;visibility:hidden;opacity:0;transition:opacity .5s,visibility .5s}
 .hint.on{visibility:visible;opacity:1}
-.hint a{display:flex;align-items:flex-end;justify-content:center;width:72px;padding-bottom:8px;pointer-events:auto}
+.hint a{display:flex;align-items:flex-end;justify-content:flex-end;width:64px;height:48px;padding:0 22px 8px 0}
 .hint svg{display:block;fill:#B4CBC0;stroke:#B4CBC0;stroke-width:1.5;stroke-linejoin:round;animation:float 1.5s ease-in-out infinite alternate}
 .hint path{animation:glow 1.5s ease-in-out infinite alternate}
 .hint path+path{animation-delay:.35s}
@@ -120,6 +120,8 @@ input[type=email]{flex:none;width:100%}
 .phone{width:min(56vw,310px);border-width:6px;border-bottom:0;border-radius:30px 30px 0 0}
 }
 @media(prefers-reduced-motion:reduce){.hint svg,.hint path{animation:none}}
+/* On narrow phones the words reach further out. */
+@media(max-width:370px){.hint a{padding-right:10px}}
 </style>
 </head>
 <body>
