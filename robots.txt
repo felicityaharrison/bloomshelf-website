@@ -5,3 +5,5 @@ Allow: /
 User-agent: *
 Disallow: /impressum.html
 Disallow: /privacy.html
+
+Sitemap: https://bloomshelf.app/sitemap.xml
